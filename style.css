@@ -4,8 +4,10 @@
     border-spacing: border-box;
 }
 body{
+    display: flex;
     background-color: lch(86.43% 86.79 90.6);
-    align-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 .check{
     height : auto;

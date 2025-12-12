@@ -45,6 +45,7 @@ btn.forEach((box) => {
       box.innerText = "o";
       turn0 = false;
     } else {
+      box.style.color ="white";
       box.innerText = "x";
       turn0 = true;
     }
